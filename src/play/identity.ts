@@ -1,0 +1,10 @@
+export const GAME_NAME = "Chalk Guess";
+export const TAGLINE = "Read the deck at the hostel games table.";
+export const PLACE = "Hostel games table";
+export const HOW = ["Guess whether the next card outranks the face-up card. Ace is high.","Tap Higher or Lower, or press Up or Down. A tie is a push. The cards already dealt are shown above, so you can count.","Wrong calls cost a chip, then two after card eight. Later cards are worth more, and a streak adds a bonus."];
+export const SUBJECT = "Common room deck";
+export const SUBJECT_LABEL = "Deck name";
+export const GAME_ID: string = "higher-or-lower";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
